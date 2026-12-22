@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Local caches and temporary test/QA folders
+.tmp-*/
+.pack-cache/
+.npm-cache/
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# OS/editor housekeeping
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

@@ -1,0 +1,5 @@
+# A local document exporter: Host routes read the current Session and build
+# downloadable Word/PDF files; the Web client adds one compact header button.
+- insert:
+    - id: document-export
+      name: '@local/dsh-document-export'

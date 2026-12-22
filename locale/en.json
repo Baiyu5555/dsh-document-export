@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation document export",
+    "description": "Click “Export conversation” at the right of the conversation title bar to download the current conversation directly as a Word (.docx), PDF (.pdf) or Markdown (.md) file. Export all turns, the first few turns, the last few turns, or tick any individual turns including a block from the middle. Choose whether to include thinking, tool calls and intermediate replies; common secrets, emails and local paths are masked by default. The editable Word file, fixed-layout PDF and plain-text Markdown include a clear title, turn headings, lists, tables and code blocks. Only the current session is read; files are generated locally and nothing is uploaded or sent through a browser print dialog. PDF export uses system Chinese fonts; Word/PDF embed supported images within size limits, while Markdown uses text placeholders."
+  }
+}

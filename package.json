@@ -1,0 +1,55 @@
+{
+  "name": "@local/dsh-document-export",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Export the current DeepSeek Harness conversation as Word, PDF or Markdown, with turn-range selection and optional thinking, tools and intermediate replies.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "examples",
+    "tests"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "make-samples": "node examples/generate-samples.mjs"
+  },
+  "dependencies": {
+    "docx": "9.18.0",
+    "marked": "18.4.2",
+    "pdfkit": "0.21.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "devDependencies": {
+    "jszip": "^3.10.1"
+  }
+}
