@@ -4,6 +4,34 @@
 
 这是一个本地双端插件：在任意对话标题栏右侧点击 **导出对话**，选择格式、导出范围和需要包含的内容，即可直接下载文件。界面保持简单，文档也不加封面、主题或装饰性版式。
 
+## 下载与安装
+
+当前版本：**v1.1.0**。支持 DeepSeek Harness `0.3.0-rc.4`（`engines.dsh: ^0.3.0-rc.4`）。
+
+### 下载
+
+- **推荐：下载 Release 安装包**  
+  打开 [Releases](https://github.com/Baiyu5555/dsh-document-export/releases/latest)，在 **v1.1.0** 的 **Assets** 中下载 [`dsh-document-export-v1.1.0.zip`](https://github.com/Baiyu5555/dsh-document-export/releases/download/v1.1.0/dsh-document-export-v1.1.0.zip)，解压后得到 `dsh-document-export` 文件夹。
+- **或者下载源码 ZIP**  
+  在仓库页面点击绿色 **Code → Download ZIP**，解压后同样得到包含 `package.json` 的 `dsh-document-export` 文件夹。
+- **或者用 Git 克隆**
+
+  ```powershell
+  git clone https://github.com/Baiyu5555/dsh-document-export.git
+  cd dsh-document-export
+  npm install
+  ```
+
+### 安装到 DeepSeek Harness
+
+1. 打开 DeepSeek Harness，点击左侧的 **插件**。
+2. 点击右上角的 **添加插件**，选择从本地目录 / 本地文件夹安装（不同版本菜单文字可能略有不同）。
+3. 选择解压或克隆得到的 `dsh-document-export` 文件夹本身——它应当直接包含 `package.json`，不要选择 `src` 或 `client.js`。
+4. 安装完成后，在已安装插件列表中找到 **对话文档导出**，确认开关已开启。首次安装时 DSH 会处理插件依赖；如果 DSH 没有自动安装依赖，请先在该文件夹运行 `npm install` 后再添加本地目录。
+5. 回到一段对话，标题栏右侧会出现 **导出对话**。首次打开导出弹窗时，当前对话会被自动读取。
+
+发布包和克隆下来的源码都不包含 `node_modules`，依赖会根据 `package.json` 在线安装。更新插件时，下载新版 Release ZIP 替换文件夹内容，或在克隆目录执行 `git pull`，然后重新打开插件/对话。
+
 ![导出对话弹窗：Word / PDF / Markdown 三种格式、导出范围与内容选项](docs/screenshots/dialog.webp)
 
 选择“自选轮次”后，可以逐轮勾选任意中间轮次；每行会显示原轮次编号和提问预览：

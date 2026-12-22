@@ -4,6 +4,14 @@
   "private": true,
   "description": "Export the current DeepSeek Harness conversation as Word, PDF or Markdown, with turn-range selection and optional thinking, tools and intermediate replies.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Baiyu5555/dsh-document-export.git"
+  },
+  "homepage": "https://github.com/Baiyu5555/dsh-document-export#readme",
+  "bugs": {
+    "url": "https://github.com/Baiyu5555/dsh-document-export/issues"
+  },
   "type": "module",
   "exports": {
     ".": "./index.js",
