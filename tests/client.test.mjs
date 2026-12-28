@@ -136,9 +136,9 @@ test('apply registers locale dictionaries, one style effect and the header expor
 
 test('package manifest, display metadata and icons are coherent and non-decorative', () => {
   assert.equal(pkg.name, '@local/dsh-document-export')
-  assert.equal(pkg.version, '1.1.0')
+  assert.equal(pkg.version, '1.1.1')
   assert.equal(pkg.type, 'module')
-  assert.equal(pkg.engines.dsh, '^0.3.0-rc.4')
+  assert.equal(pkg.engines.dsh, '^0.4.0-rc.1')
   assert.equal(pkg.exports['./client'], './client.js')
   assert.equal(pkg.exports['./icon'], './icon.svg')
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml')

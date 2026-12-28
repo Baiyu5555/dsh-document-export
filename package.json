@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-document-export",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "Export the current DeepSeek Harness conversation as Word, PDF or Markdown, with turn-range selection and optional thinking, tools and intermediate replies.",
   "license": "MIT",
@@ -34,7 +34,7 @@
     "tests"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-rc.1"
   },
   "scripts": {
     "test": "node --test --test-isolation=none tests/*.test.mjs",

@@ -6,12 +6,12 @@
 
 ## 下载与安装
 
-当前版本：**v1.1.0**。支持 DeepSeek Harness `0.3.0-rc.4`（`engines.dsh: ^0.3.0-rc.4`）。
+当前版本：**v1.1.1**。支持 DeepSeek Harness `0.4.0-rc.1`（`engines.dsh: ^0.4.0-rc.1`）。
 
 ### 下载
 
 - **推荐：下载 Release 安装包**  
-  打开 [Releases](https://github.com/Baiyu5555/dsh-document-export/releases/latest)，在 **v1.1.0** 的 **Assets** 中下载 [`dsh-document-export-v1.1.0.zip`](https://github.com/Baiyu5555/dsh-document-export/releases/download/v1.1.0/dsh-document-export-v1.1.0.zip)，解压后得到 `dsh-document-export` 文件夹。
+  打开 [Releases](https://github.com/Baiyu5555/dsh-document-export/releases/latest)，在 **v1.1.1** 的 **Assets** 中下载 [`dsh-document-export-v1.1.1.zip`](https://github.com/Baiyu5555/dsh-document-export/releases/download/v1.1.1/dsh-document-export-v1.1.1.zip)，解压后得到 `dsh-document-export` 文件夹。
 - **或者下载源码 ZIP**  
   在仓库页面点击绿色 **Code → Download ZIP**，解压后同样得到包含 `package.json` 的 `dsh-document-export` 文件夹。
 - **或者用 Git 克隆**
@@ -99,8 +99,8 @@ Word 和 PDF 都按普通的学习/工作文档排版；Markdown 使用清楚的
 
 ## 兼容性与验证
 
-- 运行环境：DeepSeek Harness `0.3.0-rc.4`，Web 载体（桌面版或 `dsh web`）。
-- `engines.dsh`：`^0.3.0-rc.4`。
+- 运行环境：DeepSeek Harness `0.4.0-rc.1`，Web 载体（桌面版或 `dsh web`）。
+- `engines.dsh`：`^0.4.0-rc.1`。
 - 测试：`npm test`（65 项，涵盖会话提取、脱敏、Markdown 导出、轮次范围选择、DOCX 内容与结构、PDF 二进制与字体嵌入、标题着色规则、长工具输出分页、路由安全、客户端字典/主题 token）。
 - 视觉检查：用 LibreOffice 把真实生成的 DOCX 转成 PDF，以及直接用 Poppler 渲染生成的 PDF，检查了正文、表格、代码、列表、分页和页码。
 
